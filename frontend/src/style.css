@@ -1,0 +1,6 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f8f4; color: #16301c; }
+main { max-width: 900px; margin: auto; padding: 16px; }
+button { margin: 0 8px 12px 0; padding: 8px 18px; }
+.map { height: 60vh; border-radius: 8px; }
+table { width: 100%; margin-top: 12px; border-collapse: collapse; text-align: left; }
+td, th { padding: 6px; border-bottom: 1px solid #cdd; }
